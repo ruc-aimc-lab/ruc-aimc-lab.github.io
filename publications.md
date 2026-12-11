@@ -5,6 +5,7 @@ subtitle: Journals, conferences and technical reports.
 ---
 
 ## Journals
+* Yusong Wang, Jingyuan Yang, Qijie Wei, Xiaolei Sun, Han Zhang, Yining Dai, Chan Wu, Yishuang Mao, Xufeng Zhao, Zhangwanyu Wei, Shi Feng, Zhiyan Xu, Binghui Wu, Guolong Ding, Chan Li, Yan Suo, Zejun Song, Xiang Gao, Tianhui Shan, Chunli Liu, Mengmeng Yu, Leyu Lv, Congcong Yang, Tong Su, Qian Wang, Hao Feng, Siqi Li, Xiaotong Zhang, Xirong Li, Xiao Zhang, Huiqin Lu, Weihong Yu. A Deep Learning System for Diagnosis of Fifteen Vitreoretinal Disorders with Multi-modal Widefield Imaging. npj Digital Medicine, 2027
 * Ruixiang Zhao, Jian Jia, Yan Li, Xuehan Bai, Quan Chen, Han Li, Peng Jiang, Xirong Li. [**ASR-enhanced Multimodal Representation Learning for Cross-Domain Product Retrieval**](https://ieeexplore.ieee.org/document/11329487/). IEEE Transactions on Multimedia (TMM), 2026
 *  Xianke Chen, Daizong Liu, Xun Yang, Xirong Li, Jianfeng Dong, Meng Wang, Xun Wang. **PRVR: Partially Relevant Video Retrieval**. IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026
 *  Fan Hu, Gaofeng Lu, Jun Chen, Chaonan Guo, Yuekui Yang, Xirong Li. [**AEFS: Adaptive Early Feature Selection for Deep Recommender Systems**](https://arxiv.org/abs/2509.12076). IEEE Transactions on Knowledge and Data Engineering (TKDE), 2025  <img src="https://img.shields.io/github/stars/fly-dragon211/AEFS.svg?colorA=orange&colorB=orange&logo=github" alt="Github stars">
