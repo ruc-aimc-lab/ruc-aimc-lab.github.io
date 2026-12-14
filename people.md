@@ -8,6 +8,7 @@ subtitle:
 
 + [李锡荣](https://li-xirong.github.io/) 教授、博导
 + [杨刚](http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/fjs2/538a9f67dfd74d659c3b2370f8fbaf06.htm) 副教授、硕导
++ 尹锐红 讲师
 + [许洁萍](http://info.ruc.edu.cn/jsky/rtjs/321ec0b1d90d467a9a54c10f51f05c97.htm) 副教授、硕导（退休）
 
 ## 在读博士生 PhD students 
@@ -25,7 +26,10 @@ subtitle:
 + 沈庆玮（2025）
 + 李雄文（2025，工程博士）
 + 黄朦 (2025, 工程博士)
-  
++ 罗若木（2026）
++ 詹明霞（2026）
++ 葛承泽（2026，工程博士）
++ 王云鹏 (2026, 工程博士)  
 
 ## 在读硕士生 Master students 
 
@@ -37,7 +41,8 @@ subtitle:
 + 刘境鸿（2025）
 + 甘秋燕（2025）
 + [钱凯恒](https://kaihengqian.github.io/)（2025）
-
++ 苏攀（2026）
++ 晋雨欣（2026）
 
 ## 毕业生 Alumni
 
